@@ -1,0 +1,1279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admission Form — Joyabo French Online Classes</title>
+<meta name="description" content="Apply online for Joyabo French Online Classes. Live classes on Zoom or Google Meet, Monday, Wednesday and Friday. Fill the admission form in a few minutes." />
+<meta name="theme-color" content="#1B50A8" />
+<link rel="icon" href="assets/joyabo-logo.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Admission Form — Joyabo French Online Classes" />
+<meta property="og:description" content="Apply online in a few minutes. Live classes on Zoom or Google Meet, Monday, Wednesday and Friday." />
+<meta property="og:image" content="assets/joyabo-logo.png" />
+
+<style>
+/* ===========================================================================
+   Tokens
+   =========================================================================== */
+:root{
+  --paper:#F4F6FA;
+  --paper-edge:#E7ECF5;
+  --card:#FFFFFF;
+  --ink:#0F1B33;
+  --ink-soft:#4C5870;
+  --ink-faint:#79849C;
+  --line:#D9DFEB;
+  --line-strong:#C3CCDE;
+  --blue:#1B50A8;
+  --blue-deep:#123A7D;
+  --blue-tint:#EAF0FA;
+  --blue-tint-2:#DCE6F7;
+  --rouge:#C1272D;
+  --danger:#B32318;
+  --danger-tint:#FDECEA;
+  --ok:#1D7A54;
+  --shadow:0 1px 2px rgba(15,27,51,.05), 0 8px 24px -12px rgba(15,27,51,.16);
+  --shadow-lift:0 2px 4px rgba(15,27,51,.06), 0 18px 40px -18px rgba(15,27,51,.28);
+
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+
+  --r-sm:6px;
+  --r:10px;
+  --r-lg:16px;
+  --wrap:41rem;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#0A1120;
+    --paper-edge:#141D2F;
+    --card:#121B2C;
+    --ink:#E9EEF8;
+    --ink-soft:#A7B3C9;
+    --ink-faint:#7C8AA4;
+    --line:#243049;
+    --line-strong:#33415E;
+    --blue:#7BA5EA;
+    --blue-deep:#A8C4F2;
+    --blue-tint:#17253D;
+    --blue-tint-2:#1D2F4D;
+    --rouge:#E2685F;
+    --danger:#F2887C;
+    --danger-tint:#2A1714;
+    --ok:#5FCB9B;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    --shadow-lift:0 2px 4px rgba(0,0,0,.45), 0 18px 40px -18px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0A1120;
+  --paper-edge:#141D2F;
+  --card:#121B2C;
+  --ink:#E9EEF8;
+  --ink-soft:#A7B3C9;
+  --ink-faint:#7C8AA4;
+  --line:#243049;
+  --line-strong:#33415E;
+  --blue:#7BA5EA;
+  --blue-deep:#A8C4F2;
+  --blue-tint:#17253D;
+  --blue-tint-2:#1D2F4D;
+  --rouge:#E2685F;
+  --danger:#F2887C;
+  --danger-tint:#2A1714;
+  --ok:#5FCB9B;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+  --shadow-lift:0 2px 4px rgba(0,0,0,.45), 0 18px 40px -18px rgba(0,0,0,.7);
+}
+:root[data-theme="light"]{
+  --paper:#F4F6FA;
+  --paper-edge:#E7ECF5;
+  --card:#FFFFFF;
+  --ink:#0F1B33;
+  --ink-soft:#4C5870;
+  --ink-faint:#79849C;
+  --line:#D9DFEB;
+  --line-strong:#C3CCDE;
+  --blue:#1B50A8;
+  --blue-deep:#123A7D;
+  --blue-tint:#EAF0FA;
+  --blue-tint-2:#DCE6F7;
+  --rouge:#C1272D;
+  --danger:#B32318;
+  --danger-tint:#FDECEA;
+  --ok:#1D7A54;
+  --shadow:0 1px 2px rgba(15,27,51,.05), 0 8px 24px -12px rgba(15,27,51,.16);
+  --shadow-lift:0 2px 4px rgba(15,27,51,.06), 0 18px 40px -18px rgba(15,27,51,.28);
+}
+
+/* ===========================================================================
+   Base
+   =========================================================================== */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2.5px solid var(--blue);outline-offset:2px;border-radius:3px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===========================================================================
+   Masthead
+   =========================================================================== */
+.tricolore{display:flex;height:4px}
+.tricolore span{flex:1}
+.tricolore span:nth-child(1){background:var(--blue)}
+.tricolore span:nth-child(2){background:#F2F4F8}
+.tricolore span:nth-child(3){background:var(--rouge)}
+@media (prefers-color-scheme:dark){.tricolore span:nth-child(2){background:#5B6B87}}
+:root[data-theme="dark"] .tricolore span:nth-child(2){background:#5B6B87}
+:root[data-theme="light"] .tricolore span:nth-child(2){background:#F2F4F8}
+
+.masthead{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb, var(--card) 88%, transparent);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.masthead-in{
+  max-width:var(--wrap);margin:0 auto;padding:.7rem 1.15rem;
+  display:flex;align-items:center;gap:.85rem;
+}
+.masthead img{width:132px;border-radius:4px}
+/* The logo is dark brand blue, so on a dark ground it sits on a light plaque
+   rather than being recoloured. */
+@media (prefers-color-scheme:dark){
+  .masthead img{background:#F2F4F8;padding:.3rem .45rem}
+}
+:root[data-theme="dark"] .masthead img{background:#F2F4F8;padding:.3rem .45rem}
+:root[data-theme="light"] .masthead img{background:none;padding:0}
+.masthead-tag{
+  font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-faint);border-left:1px solid var(--line-strong);padding-left:.85rem;line-height:1.35;
+}
+.rail{height:3px;background:var(--paper-edge)}
+.rail-fill{height:100%;width:0;background:var(--blue);transition:width .3s ease}
+@media (prefers-reduced-motion:reduce){.rail-fill{transition:none}}
+
+/* ===========================================================================
+   Layout
+   =========================================================================== */
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 1.15rem 5rem}
+
+.intro{padding:2.6rem 0 1.9rem}
+.eyebrow{
+  font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--blue);font-weight:650;margin:0 0 .7rem;
+}
+h1{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.85rem,6.4vw,2.6rem);line-height:1.12;letter-spacing:-.015em;
+  margin:0 0 .8rem;text-wrap:balance;
+}
+.lede{margin:0;color:var(--ink-soft);font-size:1.0625rem;max-width:34rem}
+
+.facts{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));
+  gap:1px;margin:1.7rem 0 0;padding:0;list-style:none;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+}
+.facts li{background:var(--card);padding:.8rem .95rem}
+.facts dt,.facts .k{
+  font-size:.625rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);
+}
+.facts .v{font-size:.9375rem;font-weight:600;margin-top:.2rem;font-variant-numeric:tabular-nums}
+
+/* ===========================================================================
+   Sections
+   =========================================================================== */
+fieldset{
+  border:1px solid var(--line);background:var(--card);
+  border-radius:var(--r-lg);box-shadow:var(--shadow);
+  margin:0 0 1.15rem;padding:1.5rem 1.35rem 1.6rem;
+  min-width:0;
+}
+/* Floating the legend keeps it inside the card instead of notching the border. */
+legend{padding:0;float:left;width:100%}
+fieldset::after{content:"";display:table;clear:both}
+/* Padding sits inside the float, so what follows clears it by this much. */
+.legend-in{display:flex;align-items:baseline;gap:.7rem;padding-bottom:1.15rem}
+legend+.hint,legend+.fields,legend+.receipt{margin-top:0}
+.mark{
+  font-family:var(--serif);font-size:.9375rem;font-weight:600;color:var(--blue);
+  background:var(--blue-tint);border-radius:var(--r-sm);
+  width:1.75rem;height:1.75rem;display:grid;place-items:center;flex:none;
+  translate:0 .18rem;
+}
+.legend-in h2{
+  font-family:var(--serif);font-weight:600;font-size:1.1875rem;letter-spacing:-.01em;
+  margin:0;
+}
+.hint{clear:both;margin:.55rem 0 0;color:var(--ink-soft);font-size:.9375rem}
+.hint-tight{margin:.3rem 0 0;color:var(--ink-faint);font-size:.8125rem}
+
+.fields{clear:both;display:flex;flex-direction:column;gap:1.15rem;margin-top:1.35rem}
+.row{display:grid;gap:1.15rem}
+@media (min-width:34rem){.row-2{grid-template-columns:1fr 1fr}}
+.narrow>input{max-width:14rem}
+
+/* ===========================================================================
+   Inputs
+   =========================================================================== */
+.field>label,.grouplabel{
+  display:block;font-size:.8125rem;font-weight:650;letter-spacing:.02em;
+  color:var(--ink);margin-bottom:.4rem;
+}
+.req{color:var(--rouge);font-weight:700;margin-left:.15rem}
+.opt{color:var(--ink-faint);font-weight:500;letter-spacing:0;text-transform:none;font-size:.75rem;margin-left:.3rem}
+
+input[type="text"],input[type="email"],input[type="tel"],input[type="date"],input[type="number"],textarea,select{
+  width:100%;font:inherit;font-size:1rem;color:var(--ink);
+  background:var(--paper);
+  border:1px solid var(--line-strong);border-radius:var(--r);
+  padding:.7rem .8rem;
+  transition:border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+textarea{min-height:5.5rem;resize:vertical;line-height:1.5}
+input::placeholder,textarea::placeholder{color:var(--ink-faint)}
+input:hover,textarea:hover,select:hover{border-color:var(--blue)}
+input:focus,textarea:focus,select:focus{
+  outline:none;border-color:var(--blue);background:var(--card);
+  box-shadow:0 0 0 3px var(--blue-tint-2);
+}
+@media (prefers-reduced-motion:reduce){
+  input,textarea,select{transition:none}
+}
+
+/* choice tiles */
+.choices{display:flex;flex-direction:column;gap:.5rem}
+@media (min-width:30rem){
+  .choices-2{display:grid;grid-template-columns:1fr 1fr}
+  .choices-3{display:grid;grid-template-columns:repeat(3,1fr)}
+}
+.choice{
+  display:flex;align-items:flex-start;gap:.65rem;
+  border:1px solid var(--line-strong);border-radius:var(--r);
+  padding:.7rem .8rem;cursor:pointer;background:var(--paper);
+  transition:border-color .15s ease,background .15s ease;
+}
+.choice:hover{border-color:var(--blue);background:var(--card)}
+.choice input{
+  appearance:none;-webkit-appearance:none;
+  width:1.15rem;height:1.15rem;flex:none;margin:.15rem 0 0;
+  border:1.5px solid var(--line-strong);background:var(--card);cursor:pointer;
+}
+.choice input[type="radio"]{border-radius:50%}
+.choice input[type="checkbox"]{border-radius:5px}
+.choice input:checked{border-color:var(--blue);background:var(--blue)}
+.choice input[type="radio"]:checked{box-shadow:inset 0 0 0 3.5px var(--card)}
+.choice input[type="checkbox"]:checked{
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3 3 6.4-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-size:100% 100%;
+}
+.choice:has(input:checked){border-color:var(--blue);background:var(--blue-tint);box-shadow:inset 0 0 0 1px var(--blue)}
+.choice-text{font-size:.9375rem;line-height:1.4}
+.choice-text b{display:block;font-weight:650}
+.choice-text small{display:block;color:var(--ink-soft);font-size:.8125rem;margin-top:.1rem;font-variant-numeric:tabular-nums}
+
+/* dependent input revealed by a choice */
+.follow{
+  margin:.5rem 0 0 .55rem;padding-left:1.1rem;border-left:2px solid var(--blue-tint-2);
+}
+.follow[hidden]{display:none}
+
+/* errors */
+.err{
+  display:none;margin-top:.4rem;font-size:.8125rem;color:var(--danger);font-weight:600;
+}
+.field.invalid .err,.group.invalid .err{display:block}
+.field.invalid input,.field.invalid textarea{border-color:var(--danger);background:var(--danger-tint)}
+.group.invalid .choices{
+  outline:1px solid var(--danger);outline-offset:5px;border-radius:var(--r-sm);
+}
+
+.summary{
+  display:none;border:1px solid var(--danger);background:var(--danger-tint);
+  border-radius:var(--r);padding:.95rem 1.05rem;margin:0 0 1.15rem;
+}
+.summary.show{display:block}
+.summary h2{font-family:var(--sans);font-size:.9375rem;margin:0 0 .45rem;color:var(--danger)}
+.summary ol{margin:0;padding-left:1.15rem;font-size:.875rem}
+.summary a{color:var(--danger)}
+
+/* ===========================================================================
+   Fees block — a quiet receipt, not a pricing card
+   =========================================================================== */
+.receipt{
+  clear:both;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:1.15rem;
+}
+.receipt-row{
+  display:flex;justify-content:space-between;gap:1rem;align-items:baseline;
+  padding:.75rem .95rem;border-bottom:1px solid var(--line);background:var(--paper);
+}
+.receipt-row:last-child{border-bottom:0}
+.receipt-row .k{font-size:.8125rem;color:var(--ink-soft)}
+.receipt-row .v{font-size:.875rem;font-weight:650;text-align:right}
+.receipt-row .v.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.notes{margin:1.1rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9375rem}
+.notes li+li{margin-top:.35rem}
+
+/* ===========================================================================
+   Signature
+   =========================================================================== */
+.sig-pad{
+  position:relative;border:1px dashed var(--line-strong);border-radius:var(--r);
+  background:var(--paper);touch-action:none;overflow:hidden;
+}
+.sig-pad canvas{display:block;width:100%;height:150px}
+.sig-base{
+  position:absolute;left:1rem;right:1rem;bottom:2.1rem;border-bottom:1px solid var(--line-strong);
+  pointer-events:none;
+}
+.sig-ph{
+  position:absolute;left:1rem;bottom:.7rem;font-size:.75rem;color:var(--ink-faint);pointer-events:none;
+}
+.sig-tools{display:flex;gap:.5rem;margin-top:.5rem}
+
+/* ===========================================================================
+   Buttons
+   =========================================================================== */
+.btn{
+  font:inherit;font-weight:650;font-size:.9375rem;
+  border-radius:var(--r);border:1px solid transparent;padding:.7rem 1.1rem;
+  cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  text-decoration:none;
+  transition:background .15s ease,border-color .15s ease,transform .1s ease;
+}
+.btn:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{transform:none}}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--blue-deep)}
+:root[data-theme="dark"] .btn-primary,
+:root[data-theme="dark"] .btn-primary:hover{color:#0A1120}
+@media (prefers-color-scheme:dark){.btn-primary,.btn-primary:hover{color:#0A1120}}
+:root[data-theme="light"] .btn-primary,
+:root[data-theme="light"] .btn-primary:hover{color:#fff}
+.btn-quiet{background:var(--card);border-color:var(--line-strong);color:var(--ink)}
+.btn-quiet:hover{border-color:var(--blue);color:var(--blue)}
+.btn-lg{width:100%;padding:.95rem 1.1rem;font-size:1.0625rem}
+.btn[disabled]{opacity:.6;cursor:progress}
+
+.submit-zone{margin-top:1.5rem}
+.legal{margin:.85rem 0 0;font-size:.8125rem;color:var(--ink-faint);text-align:center}
+
+.spinner{
+  width:1rem;height:1rem;border:2px solid currentColor;border-right-color:transparent;
+  border-radius:50%;animation:spin .7s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation-duration:2s}}
+
+.notice{
+  border:1px solid var(--line-strong);border-left:3px solid var(--rouge);
+  background:var(--card);border-radius:var(--r);padding:.85rem 1rem;margin:0 0 1.15rem;
+  font-size:.875rem;color:var(--ink-soft);
+}
+.notice b{color:var(--ink)}
+.notice code{font-family:var(--mono);font-size:.8125rem;background:var(--paper);padding:.1rem .3rem;border-radius:4px}
+
+/* ===========================================================================
+   Confirmation
+   =========================================================================== */
+.done{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
+  box-shadow:var(--shadow-lift);padding:2.1rem 1.5rem 1.9rem;text-align:center;margin-top:2rem;
+}
+.done-badge{
+  width:3rem;height:3rem;border-radius:50%;background:var(--blue-tint);color:var(--blue);
+  display:grid;place-items:center;margin:0 auto 1.1rem;
+}
+.done h2{font-family:var(--serif);font-size:1.5rem;font-weight:600;margin:0 0 .55rem}
+.done p{margin:0 auto;color:var(--ink-soft);max-width:28rem}
+.ref{
+  font-family:var(--mono);font-size:1.0625rem;font-weight:600;letter-spacing:.04em;
+  background:var(--paper);border:1px dashed var(--line-strong);border-radius:var(--r);
+  padding:.65rem 1rem;display:inline-block;margin:1.2rem 0 .35rem;
+}
+.next{
+  text-align:left;margin:1.6rem 0 0;padding:1.1rem 1.15rem;
+  background:var(--paper);border-radius:var(--r);border:1px solid var(--line);
+}
+.next h3{font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 .6rem}
+.next ol{margin:0;padding-left:1.15rem;font-size:.9375rem;color:var(--ink-soft)}
+.next li+li{margin-top:.35rem}
+.done-actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.5rem}
+
+footer{
+  max-width:var(--wrap);margin:0 auto;padding:0 1.15rem 3rem;
+  color:var(--ink-faint);font-size:.8125rem;text-align:center;
+}
+footer p{margin:.25rem 0}
+
+/* ===========================================================================
+   Print — a filled paper copy for the applicant's records
+   =========================================================================== */
+@media print{
+  :root{--paper:#fff;--card:#fff;--ink:#000;--ink-soft:#333;--line:#bbb;--line-strong:#888;--blue:#1B50A8;--shadow:none;--shadow-lift:none}
+  .masthead{position:static;backdrop-filter:none}
+  .rail,.submit-zone,.done-actions,.notice,.sig-tools,.eyebrow,.lede,.hint,.hint-tight{display:none!important}
+  .intro{padding:1.2rem 0 .9rem}
+  h1{font-size:20pt}
+  fieldset{box-shadow:none;border-color:#bbb;margin-bottom:.6rem;padding:.9rem 1rem 1rem}
+  .fields{gap:.7rem}
+  .legend-in{padding-bottom:.7rem}
+  legend{break-after:avoid}
+  textarea{min-height:0;height:auto}
+  .choice:not(:has(input:checked)){display:none}
+  .choice{border-color:#888;background:#fff!important;box-shadow:none!important}
+  body{font-size:11pt}
+}
+</style>
+</head>
+<body>
+
+<div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="masthead">
+  <div class="masthead-in">
+    <img src="assets/joyabo-logo.png" alt="Joyabo Montessori Educational Consult &amp; Travel Services" width="132" />
+    <p class="masthead-tag">French Online Classes<br />Admission Form</p>
+  </div>
+  <div class="rail" aria-hidden="true"><div class="rail-fill" id="rail"></div></div>
+</header>
+
+<main class="wrap">
+
+  <div class="intro" id="intro">
+    <p class="eyebrow">Enrolment · Open now</p>
+    <h1>Learn French online with Joyabo</h1>
+    <p class="lede">Fill this form to register for classes. It takes about four minutes, and everything is
+      submitted online — nothing to print, scan or send back.</p>
+
+    <ul class="facts">
+      <li><div class="k">Tuition</div><div class="v" id="fact-fee">GHS 1,500 per month</div></li>
+      <li><div class="k">Class days</div><div class="v" id="fact-days">Mon, Wed &amp; Fri</div></li>
+      <li><div class="k">Held on</div><div class="v" id="fact-platform">Zoom / Google Meet</div></li>
+    </ul>
+  </div>
+
+  <div class="notice" id="setup-notice" hidden>
+    <b>This form is not connected yet.</b> The person who set up this page still needs to paste their
+    Google Apps Script web app URL into <code>assets/config.js</code>. Answers cannot be saved until then.
+  </div>
+
+  <div class="summary" id="summary" role="alert" tabindex="-1">
+    <h2 id="summary-title">Please check these answers</h2>
+    <ol id="summary-list"></ol>
+  </div>
+
+  <form id="form" novalidate autocomplete="on">
+
+    <!-- honeypot: hidden from people, tempting to bots -->
+    <div class="sr" aria-hidden="true">
+      <label for="website">Website</label>
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <!-- ===================== SECTION A ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">A</span><h2>Personal details</h2></span>
+      </legend>
+
+      <div class="fields">
+        <div class="field" data-field="fullName">
+          <label for="fullName">Full name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="fullName" name="fullName" autocomplete="name" required
+                 placeholder="As it should appear on your certificate" />
+          <p class="err" id="err-fullName">Enter your full name.</p>
+        </div>
+
+        <div class="row row-2">
+          <div class="field" data-field="phone">
+            <label for="phone">Phone / WhatsApp number <span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required
+                   inputmode="tel" placeholder="0201234567" />
+            <p class="err" id="err-phone">Enter a phone number we can reach you on — at least 9 digits.</p>
+          </div>
+
+          <div class="field" data-field="email">
+            <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required
+                   inputmode="email" placeholder="you@example.com" />
+            <p class="err" id="err-email">Enter a valid email address, like you@example.com.</p>
+          </div>
+        </div>
+
+        <div class="field narrow" data-field="dob">
+          <label for="dob">Date of birth <span class="req" aria-hidden="true">*</span></label>
+          <input type="date" id="dob" name="dob" required />
+          <p class="err" id="err-dob">Choose your date of birth.</p>
+        </div>
+
+        <div class="group field" data-field="gender">
+          <span class="grouplabel" id="lbl-gender">Gender <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices choices-3" role="radiogroup" aria-labelledby="lbl-gender">
+            <label class="choice"><input type="radio" name="gender" value="Female" required /><span class="choice-text">Female</span></label>
+            <label class="choice"><input type="radio" name="gender" value="Male" /><span class="choice-text">Male</span></label>
+            <label class="choice"><input type="radio" name="gender" value="Prefer not to say" /><span class="choice-text">Rather not say</span></label>
+          </div>
+          <p class="err" id="err-gender">Choose one option.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== SECTION B ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">B</span><h2>Student category</h2></span>
+      </legend>
+      <p class="hint">Tell us where you are right now, so classes can be pitched at the right level.</p>
+
+      <div class="fields">
+        <div class="group field" data-field="category">
+          <span class="grouplabel" id="lbl-category">I am a <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices" role="radiogroup" aria-labelledby="lbl-category">
+            <label class="choice">
+              <input type="radio" name="category" value="University student" required data-follow="f-uni" />
+              <span class="choice-text"><b>University student</b></span>
+            </label>
+            <div class="follow" id="f-uni" hidden>
+              <label class="sr" for="catUni">Level or year</label>
+              <input type="text" id="catUni" name="categoryUniversity" placeholder="Level / year — e.g. Level 300" />
+            </div>
+
+            <label class="choice">
+              <input type="radio" name="category" value="SHS student" data-follow="f-shs" />
+              <span class="choice-text"><b>SHS student</b></span>
+            </label>
+            <div class="follow" id="f-shs" hidden>
+              <label class="sr" for="catShs">Form</label>
+              <input type="text" id="catShs" name="categorySHS" placeholder="Form — e.g. Form 2" />
+            </div>
+
+            <label class="choice">
+              <input type="radio" name="category" value="Working professional" data-follow="f-pro" />
+              <span class="choice-text"><b>Working professional</b></span>
+            </label>
+            <div class="follow" id="f-pro" hidden>
+              <label class="sr" for="catPro">Field of work</label>
+              <input type="text" id="catPro" name="categoryProfession" placeholder="Field of work — e.g. nursing, banking" />
+            </div>
+
+            <label class="choice">
+              <input type="radio" name="category" value="Other / for travel" data-follow="f-oth" />
+              <span class="choice-text"><b>Other, or learning for travel</b></span>
+            </label>
+            <div class="follow" id="f-oth" hidden>
+              <label class="sr" for="catOther">Tell us more</label>
+              <input type="text" id="catOther" name="categoryOther" placeholder="Tell us more — e.g. relocating to Canada" />
+            </div>
+          </div>
+          <p class="err" id="err-category">Choose the option that fits you best.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== SECTION C ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">C</span><h2>Your French level</h2></span>
+      </legend>
+      <p class="hint">Not sure? Pick “I don’t know” — there is an assessment on day one either way.</p>
+
+      <div class="fields">
+        <div class="group field" data-field="level">
+          <span class="grouplabel" id="lbl-level">Level right now <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices choices-2" role="radiogroup" aria-labelledby="lbl-level">
+            <label class="choice"><input type="radio" name="level" value="A0 — Complete beginner" required /><span class="choice-text"><b>Complete beginner</b><small>A0</small></span></label>
+            <label class="choice"><input type="radio" name="level" value="A1 — Beginner" /><span class="choice-text"><b>Beginner</b><small>A1</small></span></label>
+            <label class="choice"><input type="radio" name="level" value="A2 — Elementary" /><span class="choice-text"><b>Elementary</b><small>A2</small></span></label>
+            <label class="choice"><input type="radio" name="level" value="B1 — Intermediate" /><span class="choice-text"><b>Intermediate</b><small>B1</small></span></label>
+            <label class="choice"><input type="radio" name="level" value="B2+ — Advanced" /><span class="choice-text"><b>Advanced</b><small>B2 and above</small></span></label>
+            <label class="choice"><input type="radio" name="level" value="Not sure" /><span class="choice-text"><b>I don’t know</b><small>Assess me</small></span></label>
+          </div>
+          <p class="err" id="err-level">Choose your current level.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== SECTION D ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">D</span><h2>Class time preference</h2></span>
+      </legend>
+      <p class="hint">Weekday classes run <b id="hint-days">Monday, Wednesday &amp; Friday</b> on
+        <span id="hint-platform">Zoom / Google Meet</span>. Choose one slot.</p>
+
+      <div class="fields">
+        <div class="group field" data-field="slot">
+          <span class="grouplabel" id="lbl-slot">Preferred slot <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices" role="radiogroup" aria-labelledby="lbl-slot">
+            <label class="choice">
+              <input type="radio" name="slot" value="Option 1 — 5:30 PM to 7:30 PM" required />
+              <span class="choice-text"><b>Option 1</b><small>5:30 PM – 7:30 PM</small></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="slot" value="Option 2 — 7:35 PM to 9:35 PM" />
+              <span class="choice-text"><b>Option 2</b><small>7:35 PM – 9:35 PM</small></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="slot" value="Requesting another time" data-follow="f-slot" />
+              <span class="choice-text"><b>Neither works — I’d like to request another time</b><small>Class times can be adjusted to suit you</small></span>
+            </label>
+            <div class="follow" id="f-slot" hidden>
+              <label class="sr" for="slotRequest">Time you are asking for</label>
+              <input type="text" id="slotRequest" name="slotRequest" placeholder="Days and time that would work — e.g. Sat mornings, 9 AM" />
+              <p class="hint-tight">We will confirm by WhatsApp whether the slot is available.</p>
+            </div>
+          </div>
+          <p class="err" id="err-slot">Choose a time slot, or ask for another time.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== SECTION E ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">E</span><h2>Other information</h2></span>
+      </legend>
+
+      <div class="fields">
+        <div class="group field" data-field="source">
+          <span class="grouplabel" id="lbl-source">How did you hear about Joyabo French Classes? <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices choices-2" role="radiogroup" aria-labelledby="lbl-source">
+            <label class="choice"><input type="radio" name="source" value="Facebook" required /><span class="choice-text">Facebook</span></label>
+            <label class="choice"><input type="radio" name="source" value="Instagram" /><span class="choice-text">Instagram</span></label>
+            <label class="choice"><input type="radio" name="source" value="WhatsApp" /><span class="choice-text">WhatsApp</span></label>
+            <label class="choice"><input type="radio" name="source" value="A friend" /><span class="choice-text">A friend told me</span></label>
+            <label class="choice"><input type="radio" name="source" value="Other" data-follow="f-src" /><span class="choice-text">Somewhere else</span></label>
+          </div>
+          <div class="follow" id="f-src" hidden>
+            <label class="sr" for="sourceOther">Where you heard about us</label>
+            <input type="text" id="sourceOther" name="sourceOther" placeholder="Where you heard about us" />
+          </div>
+          <p class="err" id="err-source">Choose one option.</p>
+        </div>
+
+        <div class="field" data-field="goal">
+          <label for="goal">What do you hope to achieve with French? <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="goal" name="goal" required
+            placeholder="For example: pass my DELF B1, work with francophone clients, study in France, or talk with family in Togo."></textarea>
+          <p class="err" id="err-goal">Tell us in a sentence or two what you are aiming for.</p>
+        </div>
+
+        <div class="group field" data-field="internet">
+          <span class="grouplabel" id="lbl-internet">Do you have a stable internet connection and a device for online classes? <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices choices-2" role="radiogroup" aria-labelledby="lbl-internet">
+            <label class="choice"><input type="radio" name="internet" value="Yes" required /><span class="choice-text">Yes</span></label>
+            <label class="choice"><input type="radio" name="internet" value="No" /><span class="choice-text">Not yet</span></label>
+          </div>
+          <p class="err" id="err-internet">Let us know — we can advise either way.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== SECTION F ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">F</span><h2>Programme structure &amp; fees</h2></span>
+      </legend>
+
+      <div class="receipt">
+        <div class="receipt-row"><span class="k">Tuition</span><span class="v num" id="fee-line">GHS 1,500 per month</span></div>
+        <div class="receipt-row"><span class="k">Payment</span><span class="v">Monthly, in advance</span></div>
+        <div class="receipt-row"><span class="k">Class days</span><span class="v" id="days-line">Mon, Wed &amp; Fri</span></div>
+      </div>
+
+      <ul class="notes">
+        <li>An assessment on day one checks your strengths and weaknesses.</li>
+        <li>Your class is upgraded every month based on your progress.</li>
+        <li>Fees are paid monthly and in advance, before the new month begins.</li>
+      </ul>
+
+      <div class="fields">
+        <div class="group field" data-field="focus">
+          <span class="grouplabel" id="lbl-focus">Tailor my content to <span class="req" aria-hidden="true">*</span></span>
+          <div class="choices" role="radiogroup" aria-labelledby="lbl-focus">
+            <label class="choice"><input type="radio" name="focus" value="Students / school syllabus" required /><span class="choice-text"><b>My school syllabus</b><small>For students sitting exams</small></span></label>
+            <label class="choice"><input type="radio" name="focus" value="Professionals / occupation" /><span class="choice-text"><b>My occupation</b><small>Vocabulary for your line of work</small></span></label>
+            <label class="choice"><input type="radio" name="focus" value="General / everyday and work" /><span class="choice-text"><b>General French</b><small>Everyday conversation and work</small></span></label>
+          </div>
+          <p class="err" id="err-focus">Choose what your lessons should focus on.</p>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- ===================== DECLARATION ===================== -->
+    <fieldset>
+      <legend>
+        <span class="legend-in"><span class="mark" aria-hidden="true">✓</span><h2>Declaration</h2></span>
+      </legend>
+
+      <div class="fields">
+        <div class="group field" data-field="declaration">
+          <div class="choices">
+            <label class="choice">
+              <input type="checkbox" id="declaration" name="declaration" value="Yes" required />
+              <span class="choice-text">I confirm that the information above is true, and I agree to attend classes
+                consistently in the time slot I have chosen.</span>
+            </label>
+          </div>
+          <p class="err" id="err-declaration">Tick the box to confirm before submitting.</p>
+        </div>
+
+        <div class="row row-2">
+          <div class="field" data-field="signature">
+            <label for="signature">Signature — type your full name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="signature" name="signature" required autocomplete="off"
+                   placeholder="Type your name to sign" />
+            <p class="err" id="err-signature">Type your full name to sign this form.</p>
+          </div>
+          <div class="field">
+            <label for="signedOn">Date</label>
+            <input type="text" id="signedOn" name="signedOn" readonly />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="sigCanvas">Draw your signature <span class="opt">optional</span></label>
+          <div class="sig-pad">
+            <canvas id="sigCanvas" aria-label="Signature drawing area — draw with your finger or mouse"></canvas>
+            <div class="sig-base" aria-hidden="true"></div>
+            <div class="sig-ph" id="sigPh" aria-hidden="true">Sign above with your finger or mouse</div>
+          </div>
+          <div class="sig-tools">
+            <button type="button" class="btn btn-quiet" id="sigClear">Clear signature</button>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="submit-zone">
+      <button type="submit" class="btn btn-primary btn-lg" id="submit">Submit my admission form</button>
+      <p class="legal">Your answers go straight to Joyabo’s admissions sheet. We use them only to place you
+        in a class and contact you about it.</p>
+    </div>
+  </form>
+
+  <!-- ===================== CONFIRMATION ===================== -->
+  <section class="done" id="done" hidden aria-live="polite">
+    <div class="done-badge" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5" /></svg>
+    </div>
+    <h2>Your form is in. Bienvenue&nbsp;!</h2>
+    <p>We have saved your details and someone from Joyabo will contact you on the number you gave.</p>
+    <div class="ref" id="refOut">—</div>
+    <p class="hint-tight" style="text-align:center">Keep this reference for your records</p>
+
+    <div class="next">
+      <h3>What happens next</h3>
+      <ol>
+        <li>We confirm your class slot by WhatsApp or a call.</li>
+        <li>You pay the first month’s tuition before classes begin.</li>
+        <li>You get the class link, and day one starts with your assessment.</li>
+      </ol>
+    </div>
+
+    <div class="done-actions">
+      <a class="btn btn-primary" id="waBtn" hidden href="#">Message us on WhatsApp</a>
+      <a class="btn btn-quiet" id="mailBtn" hidden href="#">Email us</a>
+      <button type="button" class="btn btn-quiet" id="printBtn">Save a copy</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><b>Joyabo</b> Montessori Educational Consult &amp; Travel Services</p>
+  <p>French Online Classes — admission form</p>
+</footer>
+
+<script src="assets/config.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var CFG = window.JOYABO_CONFIG || {};
+  var ENDPOINT = (CFG.endpoint || "").trim();
+  var CONNECTED = /^https:\/\/script\.google(usercontent)?\.com\//.test(ENDPOINT);
+  var DRAFT_KEY = "joyabo-french-draft-v1";
+
+  var form = document.getElementById("form");
+  var summary = document.getElementById("summary");
+  var summaryList = document.getElementById("summary-list");
+  var submitBtn = document.getElementById("submit");
+  var doneEl = document.getElementById("done");
+  var rail = document.getElementById("rail");
+
+  /* ---------------------------------------------------------------- config */
+  function setText(id, value) {
+    var el = document.getElementById(id);
+    if (el && value) el.textContent = value;
+  }
+  setText("fact-fee", CFG.tuition);
+  setText("fee-line", CFG.tuition);
+  setText("fact-days", CFG.days);
+  setText("days-line", CFG.days);
+  setText("hint-days", CFG.days);
+  setText("fact-platform", CFG.platform);
+  setText("hint-platform", CFG.platform);
+
+  if (!CONNECTED) document.getElementById("setup-notice").hidden = false;
+
+  var wa = (CFG.whatsapp || "").replace(/[^\d]/g, "");
+  if (wa) {
+    var waBtn = document.getElementById("waBtn");
+    waBtn.href = "https://wa.me/" + wa;
+    waBtn.hidden = false;
+  }
+  if (CFG.email) {
+    var mailBtn = document.getElementById("mailBtn");
+    mailBtn.href = "mailto:" + CFG.email;
+    mailBtn.hidden = false;
+  }
+
+  /* ------------------------------------------------------------------ date */
+  var today = new Date();
+  function two(n) { return (n < 10 ? "0" : "") + n; }
+  var isoToday = today.getFullYear() + "-" + two(today.getMonth() + 1) + "-" + two(today.getDate());
+  document.getElementById("signedOn").value = today.toLocaleDateString(undefined, {
+    day: "numeric", month: "long", year: "numeric"
+  });
+  document.getElementById("dob").max = isoToday;
+
+  /* -------------------------------------------------------------- reference
+     Built here rather than on the server, so the applicant always sees the
+     same code that lands in the sheet. */
+  function reference() {
+    var y = String(today.getFullYear()).slice(2);
+    var rand = "";
+    var alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    var bytes = new Uint8Array(4);
+    (window.crypto || window.msCrypto).getRandomValues(bytes);
+    for (var i = 0; i < 4; i++) rand += alphabet[bytes[i] % alphabet.length];
+    return "JFC-" + y + two(today.getMonth() + 1) + two(today.getDate()) + "-" + rand;
+  }
+  var REF = reference();
+
+  /* --------------------------------------------------- dependent follow-ups */
+  var followOwners = Array.prototype.slice.call(form.querySelectorAll("input[data-follow]"));
+  function syncFollows() {
+    followOwners.forEach(function (input) {
+      var box = document.getElementById(input.getAttribute("data-follow"));
+      if (!box) return;
+      var show = input.checked;
+      box.hidden = !show;
+      if (!show) {
+        box.querySelectorAll("input, textarea").forEach(function (f) { f.value = ""; });
+      }
+    });
+  }
+  form.addEventListener("change", function (e) {
+    if (e.target.name) {
+      var group = form.querySelectorAll('[name="' + e.target.name + '"]');
+      if (group.length && group[0].type === "radio") syncFollows();
+    }
+    validateOne(e.target, true);
+    progress();
+    saveDraft();
+  });
+  form.addEventListener("input", function (e) {
+    if (e.target.closest(".field.invalid")) validateOne(e.target, true);
+    progress();
+    saveDraft();
+  });
+
+  /* -------------------------------------------------------------- signature */
+  var canvas = document.getElementById("sigCanvas");
+  var ph = document.getElementById("sigPh");
+  var ctx = canvas.getContext("2d");
+  var drawing = false, hasInk = false, last = null;
+
+  function sizeCanvas() {
+    var ratio = window.devicePixelRatio || 1;
+    var rect = canvas.getBoundingClientRect();
+    if (!rect.width) return;
+    var data = hasInk ? canvas.toDataURL() : null;
+    canvas.width = Math.round(rect.width * ratio);
+    canvas.height = Math.round(rect.height * ratio);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.lineWidth = 2.2;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = getComputedStyle(document.documentElement)
+      .getPropertyValue("--ink").trim() || "#0F1B33";
+    if (data) {
+      var img = new Image();
+      img.onload = function () { ctx.drawImage(img, 0, 0, rect.width, rect.height); };
+      img.src = data;
+    }
+  }
+  sizeCanvas();
+  window.addEventListener("resize", sizeCanvas);
+
+  function point(e) {
+    var r = canvas.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  }
+  canvas.addEventListener("pointerdown", function (e) {
+    drawing = true;
+    last = point(e);
+    canvas.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+  canvas.addEventListener("pointermove", function (e) {
+    if (!drawing) return;
+    var p = point(e);
+    ctx.beginPath();
+    ctx.moveTo(last.x, last.y);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+    last = p;
+    if (!hasInk) { hasInk = true; ph.hidden = true; }
+  });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(function (evt) {
+    canvas.addEventListener(evt, function () { drawing = false; });
+  });
+  document.getElementById("sigClear").addEventListener("click", function () {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    hasInk = false;
+    ph.hidden = false;
+  });
+
+  /* ------------------------------------------------------------- validation */
+  var RULES = {
+    fullName: function (v) { return v.trim().length >= 3 && v.trim().indexOf(" ") > 0
+      ? "" : "Enter your first and last name."; },
+    phone: function (v) { return v.replace(/[^\d]/g, "").length >= 9
+      ? "" : "Enter a phone number we can reach you on — at least 9 digits."; },
+    email: function (v) { return /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v.trim())
+      ? "" : "Enter a valid email address, like you@example.com."; },
+    dob: function (v) {
+      if (!v) return "Choose your date of birth.";
+      var d = new Date(v + "T00:00:00");
+      if (isNaN(d)) return "Choose your date of birth.";
+      var age = (today - d) / 31557600000;
+      if (age < 5) return "Check the year — that date of birth looks too recent.";
+      if (age > 100) return "Check the year of birth.";
+      return "";
+    },
+    goal: function (v) { return v.trim().length >= 8
+      ? "" : "Tell us in a sentence or two what you are aiming for."; },
+    signature: function (v) {
+      if (v.trim().length < 3) return "Type your full name to sign this form.";
+      var name = document.getElementById("fullName").value.trim().toLowerCase();
+      var sig = v.trim().toLowerCase();
+      if (name && sig !== name && name.indexOf(sig) === -1 && sig.indexOf(name) === -1) {
+        return "Your signature should match the full name you gave in section A.";
+      }
+      return "";
+    },
+    slotRequest: function (v) {
+      var asking = form.querySelector('input[name="slot"][value="Requesting another time"]');
+      if (asking && asking.checked && v.trim().length < 3) {
+        return "Tell us which days and time you are asking for.";
+      }
+      return "";
+    }
+  };
+
+  /* Every question that must be answered, in page order. */
+  var REQUIRED = [
+    { key: "fullName", label: "Full name" },
+    { key: "phone", label: "Phone / WhatsApp number" },
+    { key: "email", label: "Email address" },
+    { key: "dob", label: "Date of birth" },
+    { key: "gender", label: "Gender", radio: true },
+    { key: "category", label: "Student category", radio: true },
+    { key: "level", label: "Your French level", radio: true },
+    { key: "slot", label: "Class time preference", radio: true },
+    { key: "slotRequest", label: "The time you are requesting", onlyIf: function () {
+      var r = form.querySelector('input[name="slot"][value="Requesting another time"]');
+      return r && r.checked;
+    } },
+    { key: "source", label: "How you heard about us", radio: true },
+    { key: "goal", label: "What you hope to achieve" },
+    { key: "internet", label: "Internet and device", radio: true },
+    { key: "focus", label: "What to tailor your content to", radio: true },
+    { key: "declaration", label: "Declaration", check: true },
+    { key: "signature", label: "Signature" }
+  ];
+
+  function fieldWrap(key) {
+    return form.querySelector('[data-field="' + key + '"]');
+  }
+  function valueOf(item) {
+    if (item.radio) {
+      var picked = form.querySelector('input[name="' + item.key + '"]:checked');
+      return picked ? picked.value : "";
+    }
+    if (item.check) {
+      var box = document.getElementById(item.key);
+      return box && box.checked ? box.value : "";
+    }
+    var el = document.getElementById(item.key);
+    return el ? el.value : "";
+  }
+  function problem(item) {
+    if (item.onlyIf && !item.onlyIf()) return "";
+    var v = valueOf(item);
+    if (!v) {
+      if (item.radio) return "Choose one option.";
+      if (item.check) return "Tick the box to confirm before submitting.";
+    }
+    if (RULES[item.key]) return RULES[item.key](v);
+    return v ? "" : "This answer is needed.";
+  }
+  function paint(item, message) {
+    var wrap = fieldWrap(item.key);
+    if (!wrap) return;
+    var err = wrap.querySelector(".err");
+    wrap.classList.toggle("invalid", !!message);
+    if (err && message) err.textContent = message;
+    var inputs = wrap.querySelectorAll("input, textarea");
+    inputs.forEach(function (i) {
+      if (message) i.setAttribute("aria-invalid", "true");
+      else i.removeAttribute("aria-invalid");
+    });
+  }
+  function validateOne(target, quiet) {
+    if (!target || !target.name) return;
+    var item = REQUIRED.filter(function (r) {
+      return r.key === target.name || r.key === target.id;
+    })[0];
+    if (!item) {
+      /* a follow-up input can decide another field's validity */
+      if (target.name === "slot") item = REQUIRED.filter(function (r) { return r.key === "slot"; })[0];
+      if (!item) return;
+    }
+    var msg = problem(item);
+    if (quiet && msg && !fieldWrap(item.key).classList.contains("invalid")) return;
+    paint(item, msg);
+  }
+  function validateAll() {
+    var bad = [];
+    REQUIRED.forEach(function (item) {
+      var msg = problem(item);
+      paint(item, msg);
+      if (msg) bad.push({ item: item, msg: msg });
+    });
+    return bad;
+  }
+
+  /* --------------------------------------------------------------- progress */
+  function progress() {
+    var need = REQUIRED.filter(function (r) { return !r.onlyIf || r.onlyIf(); });
+    var done = need.filter(function (r) { return !problem(r); }).length;
+    rail.style.width = Math.round((done / need.length) * 100) + "%";
+  }
+
+  /* ------------------------------------------------------------------ draft */
+  function saveDraft() {
+    try {
+      var data = {};
+      new FormData(form).forEach(function (v, k) { data[k] = v; });
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(data));
+    } catch (e) { /* private mode, full storage — a lost draft is not fatal */ }
+  }
+  function loadDraft() {
+    var raw;
+    try { raw = localStorage.getItem(DRAFT_KEY); } catch (e) { return; }
+    if (!raw) return;
+    var data;
+    try { data = JSON.parse(raw); } catch (e) { return; }
+    Object.keys(data).forEach(function (k) {
+      var nodes = form.querySelectorAll('[name="' + k + '"]');
+      nodes.forEach(function (n) {
+        if (n.type === "radio" || n.type === "checkbox") {
+          if (n.value === data[k]) n.checked = true;
+        } else if (!n.readOnly) {
+          n.value = data[k];
+        }
+      });
+    });
+    syncFollows();
+  }
+  loadDraft();
+  syncFollows();
+  progress();
+
+  /* ----------------------------------------------------------------- submit */
+  function payload() {
+    var data = { reference: REF, formVersion: "web-1", userAgent: navigator.userAgent };
+    new FormData(form).forEach(function (v, k) { data[k] = typeof v === "string" ? v.trim() : v; });
+    delete data.website;
+    data.signedOn = isoToday;
+    if (hasInk) {
+      try { data.signatureImage = canvas.toDataURL("image/png"); } catch (e) { /* ignore */ }
+    }
+    return data;
+  }
+
+  /* Two ways to reach Apps Script. The fetch is preferred because we can read
+     the reply; the hidden-iframe POST is the fallback for browsers or networks
+     that block the cross-origin read, and it still delivers the data. */
+  function sendByFetch(data) {
+    var body = new URLSearchParams();
+    Object.keys(data).forEach(function (k) { body.append(k, data[k]); });
+    return fetch(ENDPOINT, { method: "POST", body: body })
+      .then(function (res) { return res.text(); })
+      .then(function (text) {
+        var json = null;
+        try { json = JSON.parse(text); } catch (e) { /* non-JSON reply */ }
+        if (json && json.ok === false) throw new Error(json.error || "The sheet rejected the entry.");
+        return true;
+      });
+  }
+  function sendByIframe(data) {
+    return new Promise(function (resolve, reject) {
+      var name = "joyabo-post-" + Date.now();
+      var frame = document.createElement("iframe");
+      frame.name = name;
+      frame.style.display = "none";
+      document.body.appendChild(frame);
+
+      var post = document.createElement("form");
+      post.method = "POST";
+      post.action = ENDPOINT;
+      post.target = name;
+      post.style.display = "none";
+      Object.keys(data).forEach(function (k) {
+        var i = document.createElement("input");
+        i.type = "hidden";
+        i.name = k;
+        i.value = data[k];
+        post.appendChild(i);
+      });
+      document.body.appendChild(post);
+
+      var settled = false;
+      function finish(ok, why) {
+        if (settled) return;
+        settled = true;
+        setTimeout(function () {
+          if (frame.parentNode) frame.parentNode.removeChild(frame);
+          if (post.parentNode) post.parentNode.removeChild(post);
+        }, 1500);
+        ok ? resolve(true) : reject(new Error(why));
+      }
+      frame.addEventListener("load", function () { finish(true); });
+      frame.addEventListener("error", function () { finish(false, "The submission could not be sent."); });
+      setTimeout(function () { finish(true); }, 12000); /* Apps Script accepted it but never reported back */
+      post.submit();
+    });
+  }
+
+  function busy(on) {
+    submitBtn.disabled = on;
+    submitBtn.innerHTML = on
+      ? '<span class="spinner" aria-hidden="true"></span> Sending…'
+      : "Submit my admission form";
+  }
+  var SUMMARY_SHOWN = 6; /* a wall of red is not useful — list a few, count the rest */
+
+  function showSummary(bad) {
+    summaryList.innerHTML = "";
+    bad.slice(0, SUMMARY_SHOWN).forEach(function (b) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = "#";
+      a.textContent = b.item.label + " — " + b.msg;
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var wrap = fieldWrap(b.item.key);
+        var focusable = wrap && wrap.querySelector("input, textarea");
+        if (focusable) {
+          focusable.focus();
+          wrap.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+      li.appendChild(a);
+      summaryList.appendChild(li);
+    });
+    if (bad.length > SUMMARY_SHOWN) {
+      var rest = document.createElement("li");
+      var n = bad.length - SUMMARY_SHOWN;
+      rest.textContent = "…and " + n + (n === 1 ? " more question" : " more questions") + " further down.";
+      summaryList.appendChild(rest);
+    }
+    document.getElementById("summary-title").textContent =
+      bad.length === 1 ? "One answer still needs attention" : bad.length + " answers still need attention";
+    summary.classList.add("show");
+    summary.focus();
+    summary.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  function fail(message) {
+    summaryList.innerHTML = "";
+    var li = document.createElement("li");
+    li.textContent = message;
+    summaryList.appendChild(li);
+    document.getElementById("summary-title").textContent = "Your form was not sent";
+    summary.classList.add("show");
+    summary.focus();
+    summary.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    if (document.getElementById("website").value) return; /* honeypot filled: a bot */
+
+    var bad = validateAll();
+    progress();
+    if (bad.length) { showSummary(bad); return; }
+    summary.classList.remove("show");
+
+    if (!CONNECTED) {
+      fail("This page is not connected to a Google Sheet yet, so nothing was saved. " +
+           "Whoever set up the form needs to add the Apps Script URL in assets/config.js.");
+      return;
+    }
+
+    busy(true);
+    var data = payload();
+
+    sendByFetch(data)
+      .catch(function () { return sendByIframe(data); })
+      .then(function () {
+        try { localStorage.removeItem(DRAFT_KEY); } catch (err) { /* nothing to clean */ }
+        document.getElementById("refOut").textContent = REF;
+        document.getElementById("intro").hidden = true;
+        form.hidden = true;
+        summary.classList.remove("show");
+        doneEl.hidden = false;
+        rail.style.width = "100%";
+        doneEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function (err) {
+        busy(false);
+        fail((err && err.message ? err.message : "The submission failed.") +
+             " Please check your connection and try again — your answers are still here.");
+      });
+  });
+
+  document.getElementById("printBtn").addEventListener("click", function () { window.print(); });
+
+  /* Warn before losing a half-filled form. */
+  window.addEventListener("beforeunload", function (e) {
+    if (doneEl.hidden === false) return;
+    var filled = false;
+    new FormData(form).forEach(function (v, k) {
+      if (k !== "signedOn" && String(v).trim()) filled = true;
+    });
+    if (filled) { e.preventDefault(); e.returnValue = ""; }
+  });
+})();
+</script>
+</body>
+</html>
